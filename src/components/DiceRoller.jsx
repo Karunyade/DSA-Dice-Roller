@@ -28,13 +28,13 @@ const STARTERS = [
 ];
 
 const CTA_MESSAGES = [
-  "🧠 Remember more, stress less with AlgoPet.",
-  "⚡ Unlock sharp focus, every time.",
-  "⏳ Build habits that stick for life.",
-  "🔥 Boost your memory, boost your confidence.",
-  "⏳ Motivation fades. AlgoPet keeps you moving.",
-  "😓 Solving isn't enough. AlgoPet makes it stick.",
-  "🎯 Your routine is broken. AlgoPet fixes it.",
+  "🧠 Forget patterns? AlgoPet locks them in.",
+  "⚡ Lose focus fast? AlgoPet keeps you sharp.",
+  "⏳ Struggle with habits? AlgoPet makes them stick.",
+  "🔥 Concepts fade? AlgoPet burns them into memory.",
+  "😓 Motivation drops? AlgoPet pushes you forward.",
+  "🎯 Routine broken? AlgoPet rebuilds it.",
+  "📅 Skip practice? AlgoPet pulls you back on track.",
 ];
 
 const randomCTA = CTA_MESSAGES[Math.floor(Math.random() * CTA_MESSAGES.length)];
@@ -492,28 +492,6 @@ const DiceRoller = ({ onRoll }) => {
             </Box>
             <strong>😁{result.motivation}</strong>
           </Typography>
-
-          <Button
-            variant="contained"
-            href="https://algopet-join-waitlist.vercel.app"
-            target="_blank"
-            sx={{
-              mt: 3,
-              backgroundColor: "#151311",
-              color: "#fff",
-              borderRadius: "16px",
-              fontWeight: "bold",
-              fontSize: { xs: "0.9rem", sm: "1rem" },
-              textTransform: "none",
-              px: { xs: 2, sm: 3 },
-              "&:hover": {
-                backgroundColor: "#ffd900ff",
-                color: "black",
-              },
-            }}
-          >
-            {randomCTA}
-          </Button>
         </Box>
       </Modal>
 
@@ -561,6 +539,28 @@ const DiceRoller = ({ onRoll }) => {
           >
             Congratulations! You completed the 45-minute DSA challenge! 🏆
           </Typography>
+
+              <Button
+          variant="contained"
+          href="https://algopet-join-waitlist.vercel.app"
+          target="_blank"
+          sx={{
+            mt: 3,
+            backgroundColor: "#bb00ffff",
+            color: "#ffffffff",
+            borderRadius: "16px",
+            fontWeight: "bold",
+            fontSize: { xs: "0.9rem", sm: "1rem" },
+            textTransform: "none",
+            px: { xs: 2, sm: 3 },
+            "&:hover": {
+              backgroundColor: "#000000ff",
+              color: "white",
+            },
+          }}
+        >
+          {randomCTA}
+        </Button>
 
           <Button
             variant="contained"
